@@ -363,6 +363,20 @@
       ],
       "enabled": true,
       "weight": 5
+    },
+    {
+      "name": "Levy的博客",
+      "link": "https://levy.asia",
+      "avatar": "https://levy.asia/_nuxt/avatar.DXs9uOgo.webp",
+      "linkpage": "https://levy.asia/links/",
+      "verified": false,
+      "rss": "https://levy.asia/rss.xml",
+      "desc": "技术、思考与生活碎片",
+      "tags": [
+        "Blog"
+      ],
+      "enabled": true,
+      "weight": 5
     }
   ],
   "version": 1,
